@@ -1,0 +1,8 @@
+{
+  "name": "bob-linear",
+  "version": "0.3.0",
+  "description": "Turn any ask (a Slack thread, a #customer-chats summary, a customer email, call notes, a screenshot) into a complete Bank of Bots Linear issue. When a customer is behind it, it pulls who they are from Attio and attaches their name, ID, CRM link and ARR automatically.",
+  "author": {
+    "name": "Bank of Bots Ops"
+  }
+}

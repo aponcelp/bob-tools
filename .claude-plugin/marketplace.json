@@ -1,0 +1,12 @@
+{
+  "name": "bob-tools",
+  "owner": { "name": "Bank of Bots" },
+  "plugins": [
+    {
+      "name": "bob-linear",
+      "source": "./plugins/bob-linear",
+      "description": "Turn any ask into a complete Bank of Bots Linear issue, with the customer pulled from Attio automatically.",
+      "version": "0.3.0"
+    }
+  ]
+}
